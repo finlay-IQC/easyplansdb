@@ -7,12 +7,35 @@
   <meta name="robots" content="noindex, nofollow">
 
   <!-- TRACKING HEAD CODES GO HERE: Meta Pixel, GA4, GTM Head, TikTok, etc. -->
+  <!-- Meta Pixel (Easy Plans DB): fires PageView on every page load -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4671836726425674');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel -->
   <!-- [GTM HEAD] -->
   <!-- [OTHER TRACKING] -->
 
   <!-- CONVERSION EVENT GOES HERE: Fire Meta Schedule event, Google Ads conversion, etc.
        This page is the only one that should fire the booked-call conversion.
        UTMs and click IDs are available as window.EPD.attribution once script.js has loaded. -->
+  <!-- Meta Lead event: this page is only reached after the GHL form is submitted.
+       Fires once per session so a refresh doesn't count a second lead. -->
+  <script>
+    (function () {
+      var done = false;
+      try { done = sessionStorage.getItem('epd_lead_tracked') === '1'; } catch (e) {}
+      if (!done && window.fbq) {
+        fbq('track', 'Lead', { content_name: 'Free Project Quote' });
+        try { sessionStorage.setItem('epd_lead_tracked', '1'); } catch (e) {}
+      }
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +44,7 @@
 </head>
 <body>
   <!-- TRACKING BODY CODES GO HERE: GTM Body noscript, etc. -->
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4671836726425674&ev=PageView&noscript=1"></noscript>
   <!-- [GTM BODY] -->
 
   <header class="epd-ty">
