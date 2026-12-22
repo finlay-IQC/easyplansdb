@@ -188,8 +188,8 @@ p { margin: 0; }
   color: var(--epd-navy);
 }
 .epd-hero__form-head p { margin-top: 6px; font-size: 15px; color: var(--epd-muted); }
-.epd-hero__form-embed { margin-top: 14px; min-height: 720px; } /* reserves space so the page doesn't jump while the form loads */
-.epd-hero__form-embed iframe { display: block; min-height: 720px; }
+.epd-hero__form-embed { margin-top: 14px; }
+.epd-hero__form-embed iframe { display: block; } /* height is set by GHL's form_embed.js to fit the survey */
 .epd-hero__form-call { margin-top: 12px; font-size: 15px; font-weight: 500; text-align: center; }
 .epd-hero__form-call a { color: var(--epd-navy); text-underline-offset: 3px; }
 .epd-hero__trust li { display: flex; align-items: center; gap: 6px; }
