@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Book Your Free Project Quote | Easy Plans DB – East London &amp; Essex Design &amp; Build</title>
-  <meta name="description" content="Extensions, loft conversions, full refurbishments and new builds across East London and Essex. Book your free project quote with Easy Plans DB.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Your Free Project Quote | Easy Plans DB – East London &amp; Essex Design &amp; Build</title>
+<meta name="description" content="Extensions, loft conversions and full refurbishments across East London and Essex, designed and built by one team. Book your free project quote with Easy Plans DB.">
 
   <!-- TRACKING HEAD CODES GO HERE: Meta Pixel, GA4, GTM Head, TikTok, etc. -->
   <!-- Meta Pixel (Easy Plans DB): fires PageView on every page load -->
@@ -30,292 +30,560 @@
   <!-- [GTM HEAD] -->
   <!-- [OTHER TRACKING] -->
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500&display=swap">
-  <link rel="preload" as="image" href="images/kitchen-extension-open-plan.webp">
-  <link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="images/kitchen-extension-open-plan.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16295A; --navy-900:#0E1A3A; --navy-700:#1F3A7A; --navy-50:#EEF3FF;
+  --ink:#14182B; --muted:#5A6275; --line:#E3E6EE; --bg:#F4F5F9;
+  --cta:#F2A93B; --cta-hover:#E3982A; --cta-ink:#0E1A3A;
+  --ok:#1E8E5A; --bad:#C2362F; --star:#FFB400;
+  --r:16px; --shadow:0 12px 32px rgba(14,26,58,.12);
+  --head:"Barlow Condensed",Barlow,"Arial Narrow",sans-serif;
+  --body:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:1.05;letter-spacing:.2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.section{padding:48px 0}
+.section.alt{background:var(--bg)}
+.head{text-align:center;max-width:720px;margin:0 auto}
+.head h2{font-size:clamp(30px,5vw,46px);color:var(--navy-900)}
+.head p{color:var(--muted);font-size:18px;margin-top:8px}
+
+/* Buttons: only place --cta is used */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border:0;border-radius:999px;background:var(--cta);color:var(--cta-ink);font:700 18px/1 var(--body);cursor:pointer;text-decoration:none;box-shadow:0 8px 18px rgba(242,169,59,.35);transition:transform .15s ease,background .15s ease}
+.btn:hover{background:var(--cta-hover);transform:translateY(-1px)}
+.btn:focus-visible,input:focus-visible,summary:focus-visible,.arrow:focus-visible{outline:3px solid #7FA6FF;outline-offset:2px}
+.cta-row{text-align:center;margin-top:32px}
+.cta-row small{display:block;color:var(--muted);font-size:14px;margin-top:10px}
+.dark .cta-row small{color:#C9D3EE}
+
+/* Header */
+.top{position:absolute;inset:0 0 auto 0;z-index:5}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;color:#fff;font:700 22px/1 var(--head);letter-spacing:.08em;white-space:nowrap}
+.logo b{border:2px solid #fff;padding:2px 6px}
+.phone{color:#fff;font-weight:600;text-decoration:none;display:flex;align-items:center;gap:8px}
+.phone svg{width:18px;height:18px}
+
+/* Hero */
+.hero{position:relative;color:#fff;background:var(--navy-900)}
+.hero::before{content:"";position:absolute;inset:0;background:url("images/kitchen-extension-open-plan.webp") center/cover no-repeat;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,58,.6),rgba(14,26,58,.9) 65%,rgba(14,26,58,.97))}
+.hero .wrap{position:relative;z-index:2;padding-top:84px;padding-bottom:36px;display:grid;gap:24px}
+.hero .wrap>*{min-width:0}
+.eyebrow{font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#C9D6FF;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:2px;background:#C9D6FF;flex:0 0 28px}
+.hero h1{font-size:clamp(36px,7vw,62px);margin-top:16px}
+.hero .sub{font-size:19px;color:#E6EBF7;margin-top:20px;max-width:560px;line-height:1.6}
+.surveyor{margin-top:24px;display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 16px;max-width:560px;font-weight:600}
+.surveyor svg{flex:0 0 26px;height:26px;color:#9FC1FF}
+.checks{list-style:none;display:grid;gap:14px}
+.checks li{display:flex;gap:10px;color:#E6EBF7}
+.checks svg{flex:0 0 22px;height:22px;color:#7FE0A8;margin-top:2px}
+.hero-review{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
+.stars{display:flex;gap:3px;color:var(--star)}
+.stars svg{width:18px;height:18px}
+.hero-review q{display:block;font-size:19px;font-weight:600;margin-top:8px}
+.hero-review small{display:block;color:#B9C4E2;margin-top:6px;font-size:14px}
+
+.hero-side{display:grid;gap:12px}
+.ratebadge{margin:6px 10px 4px;background:#fff;color:var(--ink);border-radius:14px;padding:14px 16px;border:1px solid #E3E6EE;box-shadow:0 18px 40px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.15);transform:rotate(-2deg);transform-origin:center}
+.rb-head{display:flex;align-items:center;gap:10px}
+.rb-av{flex:0 0 36px;height:36px;border-radius:50%;background:var(--navy-700);color:#fff;display:grid;place-items:center;font-weight:700}
+.rb-who{flex:1;min-width:0;line-height:1.25}
+.rb-who strong{display:block;font-size:15px;color:var(--navy-900)}
+.rb-who span{display:block;font-size:12.5px;color:var(--muted)}
+.rb-ver{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--ok);background:#EAF6EF;border-radius:99px;padding:4px 8px;white-space:nowrap}
+.rb-ver svg{width:13px;height:13px}
+.ratebadge .stars{margin-top:10px}
+.ratebadge q{display:block;font-weight:700;font-size:17px;margin-top:6px;color:var(--navy-900)}
+.ratebadge small{display:block;color:var(--muted);font-size:12.5px;margin-top:6px;padding-top:6px;border-top:1px solid #EEF0F5}
+/* Form */
+.formcard{background:#fff;color:var(--ink);border-radius:18px;box-shadow:var(--shadow);padding:22px 20px 18px}
+.formcard h2{font-size:30px;color:var(--navy-900)}
+.intro{color:var(--muted);font-size:15px;margin-top:4px}
+.survey-slot{margin-top:12px}
+.survey-slot iframe{display:block;width:100%;border:0}
+.foot{text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+.foot a,.callalt a{color:var(--navy-700)}
+.callalt{text-align:center;font-size:15px;margin-top:8px}
+.callalt a{font-weight:700}
+
+/* Trust strip */
+.trust{background:var(--navy);color:#fff}
+.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:16px 20px;text-align:center}
+.trust strong{display:block;font:700 30px/1 var(--head)}
+.trust span{font-size:13px;color:#C9D3EE}
+
+/* Reviews carousel */
+.carousel{position:relative;margin-top:28px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 12px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.rcard{flex:0 0 86%;scroll-snap-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.rphoto{position:relative}
+.rphoto small{position:absolute;left:10px;top:10px;background:rgba(14,26,58,.85);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:99px}
+.rcard img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dfe3ec}
+.rbody{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.rbody q{font-size:18px;font-weight:500}
+.rmeta{margin-top:auto;font-size:14px;color:var(--muted)}
+.rmeta strong{color:var(--ink)}
+.tag{align-self:flex-start;background:var(--navy-50);color:var(--navy-700);font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px}
+.arrow{position:absolute;top:110px;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:var(--navy-700);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);z-index:2}
+.arrow svg{width:22px;height:22px}
+.arrow.prev{left:8px}.arrow.next{right:8px}
+
+/* Horror stories */
+.vs{display:grid;gap:14px;margin-top:28px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.vbad{padding:18px 20px 14px}
+.label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.vbad .label{color:var(--bad)}
+.vbad h3{font-size:22px;margin-top:4px;color:var(--ink)}
+.vbad p{color:var(--muted);font-size:16px;margin-top:2px}
+.vgood{flex:1;background:#F1F8F3;border-top:1px dashed #BFDCCB;padding:14px 20px;display:flex;gap:10px;align-items:flex-start}
+.vgood svg{flex:0 0 22px;height:22px;color:var(--ok);margin-top:2px}
+.vgood .label{color:var(--ok)}
+.vgood p{font-weight:600;color:#17432D}
+
+/* Project marquee */
+.marquee{margin-top:28px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mtrack{display:flex;gap:16px;width:max-content;animation:slide 60s linear infinite}
+.marquee:hover .mtrack{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.mitem{position:relative;width:300px;flex:0 0 auto;border-radius:var(--r);overflow:hidden;background:#dfe3ec}
+.mitem img{width:100%;height:225px;object-fit:cover}
+.mitem span{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(14,26,58,.88);color:#fff;font-size:14px;font-weight:600;padding:7px 11px;border-radius:10px}
+
+/* Steps timeline */
+.timeline{list-style:none;margin:32px auto 0;max-width:520px;position:relative}
+.timeline::before{content:"";position:absolute;left:44px;top:40px;bottom:40px;width:3px;background:linear-gradient(var(--navy-700),#9FB3E3)}
+.tstep{position:relative;display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:14px;box-shadow:0 4px 14px rgba(14,26,58,.06)}
+.tstep:last-child{margin-bottom:0}
+.tnum{flex:0 0 52px;height:52px;border-radius:50%;background:var(--navy-700);color:#fff;display:grid;place-items:center;font:700 24px var(--head);z-index:1}
+.tstep h3{font-size:23px;color:var(--navy-900);margin-top:4px}
+.tstep p{color:var(--muted)}
+.tchev{display:none}
+
+/* Why cards */
+.why{display:grid;gap:14px;margin-top:28px}
+.wcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;gap:16px;align-items:flex-start}
+.wicon{flex:0 0 48px;height:48px;border-radius:12px;background:var(--navy-50);color:var(--navy-700);display:grid;place-items:center}
+.wicon svg{width:24px;height:24px}
+.wcard h3{font-size:22px;color:var(--navy-900)}
+.wcard p{color:var(--muted);margin-top:2px}
+
+/* FAQ */
+.faq{margin:28px auto 0;display:grid;gap:12px;max-width:820px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px}
+summary{list-style:none;cursor:pointer;padding:20px 60px 20px 22px;font-weight:700;font-size:19px;position:relative;color:var(--navy-900)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--navy-700);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 20px;color:var(--muted);font-size:18px}
+
+.guarantee{margin:28px auto 0;max-width:820px;background:var(--navy-900);color:#fff;border-radius:18px;padding:28px 24px;display:grid;gap:14px;text-align:center;justify-items:center}
+.gseal{width:84px;height:84px;border-radius:50%;border:3px solid var(--star);display:grid;place-items:center;font:700 28px/1 var(--head);color:var(--star)}
+.gseal small{display:block;font-size:11px;letter-spacing:.08em}
+.guarantee h3{font-size:clamp(26px,4vw,34px)}
+.guarantee p{color:#D5DCF0;font-size:18px;max-width:600px}
+/* Call list */
+.ticks{list-style:none;margin:28px auto 0;display:grid;gap:12px;max-width:620px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:18px;font-weight:500}
+.ticks svg{flex:0 0 22px;height:22px;color:var(--ok);margin-top:3px}
+
+/* Final + footer (matches live page) */
+.final{position:relative;color:#fff;background:var(--navy-900);overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:url("images/kitchen-extension-open-plan.webp") center/cover;opacity:.3}
+.final::after{content:"";position:absolute;inset:0;background:rgba(22,41,90,.6)}
+.final .wrap{position:relative;z-index:1;padding:64px 20px;text-align:center}
+.final h2{font-size:clamp(32px,5vw,48px)}
+.final p{color:#D5DCF0;margin-top:8px;font-size:18px}
+.final .callalt a{color:#fff}
+.final .callalt{color:#fff;font-weight:600}
+footer{background:#16295A;color:#C9D3EE;font-size:15px;padding:36px 0}
+footer .wrap{display:grid;gap:10px}
+footer a{color:#fff;margin-right:18px}
+footer small{color:#AAB4D0}
+@media(max-width:899px){footer{padding-bottom:100px}}
+
+/* Sticky CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;box-shadow:0 -6px 20px rgba(14,26,58,.15);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;transform:translateY(150%);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .25s ease}
+.sticky.show{transform:none;opacity:1;pointer-events:auto}
+.sticky .btn{flex:1;min-height:52px;font-size:17px}
+.sticky .call{flex:0 0 52px;height:52px;border-radius:50%;border:2px solid var(--navy-700);display:grid;place-items:center;color:var(--navy-700)}
+.sticky .call svg{width:22px;height:22px}
+body{padding-bottom:0}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(10,19,48,.6);padding:0}
+.modal.open{display:flex;animation:fadebg .2s ease}
+@keyframes fadebg{from{opacity:0}to{opacity:1}}
+.modal .formcard{width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;position:relative;animation:up .25s ease}
+@keyframes up{from{transform:translateY(30px)}to{transform:none}}
+.modal .formcard h2{padding-right:44px}
+.close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:24px;cursor:pointer;color:var(--ink)}
+body.lock{overflow:hidden}
+
+/* Desktop */
+@media(min-width:900px){
+  .section{padding:72px 0}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;grid-template-areas:"copy form" "proof form";grid-template-rows:auto 1fr;padding-top:112px;padding-bottom:64px;gap:36px 56px}
+  .hero-copy{padding-top:8px}
+  .hero-copy{grid-area:copy}.hero-proof{grid-area:proof}.hero-side{grid-area:form;align-self:start}.hero .formcard{padding:28px}
+  .trust .wrap{padding:22px 20px}
+  .rcard{flex:0 0 calc((100% - 32px)/3)}
+  .vs{grid-template-columns:1fr 1fr;gap:18px}
+  .mitem{width:380px}.mitem img{height:285px}
+  .timeline{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;max-width:none;align-items:start;gap:0}
+  .timeline::before{display:none}
+  .tstep{flex-direction:column;align-items:center;text-align:center;padding:28px 22px;margin:0;height:100%}
+  .timeline{align-items:stretch}
+  .tchev{align-self:center;padding:0 10px}
+  .tnum{flex:0 0 auto;width:64px;height:64px;font-size:28px}
+  .tstep h3{margin-top:14px}
+  .tchev{display:grid;place-items:center;color:#9FB3E3}
+  .tchev svg{width:40px;height:40px}
+  .why{grid-template-columns:1fr 1fr;gap:18px}
+  .carousel{padding:0 64px}
+  .arrow.prev{left:0}.arrow.next{right:0}
+  .sticky{left:auto;right:24px;bottom:24px;background:none;box-shadow:none;padding:0;width:auto}
+  .sticky .btn{flex:0 0 auto;padding:0 32px}
+  .sticky .call{background:#fff}
+  .modal{align-items:center;padding:20px}
+  .modal .formcard{border-radius:20px}
+}
+@media(max-width:420px){.phone{font-size:14px}.logo{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.marquee{overflow-x:auto}}
+</style>
 </head>
 <body>
   <!-- TRACKING BODY CODES GO HERE: GTM Body noscript, etc. -->
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4671836726425674&ev=PageView&noscript=1"></noscript>
   <!-- [GTM BODY] -->
 
-  <!-- Hero: photo inside a navy inset frame, copy bottom-left over a scrim.
-       The form sits in the hero so it shows above the fold: over the photo on the right on desktop,
-       straight under the headline on mobile. Every CTA on the page scrolls to #quote. -->
-  <header class="epd-hero" id="top">
-    <div class="epd-hero__stage">
-      <div class="epd-hero__frame">
-        <img class="epd-hero__img" src="images/kitchen-extension-open-plan.webp" alt="Finished open-plan kitchen extension with a long island and steel-framed glass doors" width="1600" height="1050" fetchpriority="high">
-        <div class="epd-hero__top">
-          <span class="epd-wordmark">Easy Plans <b>DB</b></span>
-          <a class="epd-hero__phone" href="tel:+447506699550" aria-label="Call Easy Plans DB on 07506 699 550">07506 699 550</a>
-        </div>
-        <div class="epd-hero__copy">
-          <p class="epd-eyebrow epd-eyebrow--light">For homeowners across East London and Essex</p>
-          <h1 class="epd-hero__title">Your renovation, finished on time and on budget</h1>
-          <p class="epd-hero__sub">Extensions, loft conversions, full refurbishments and new builds, designed and built by one team.</p>
-        </div>
-      </div>
 
-      <section class="epd-hero__form" id="quote" aria-labelledby="quote-title">
-        <div class="epd-hero__form-head">
-          <h2 id="quote-title">Book Your Free Project Quote</h2>
-          <p>Takes 2 minutes. You're not committing to anything.</p>
-        </div>
-        <div class="epd-hero__form-embed">
-            <!--
-              GoHighLevel survey embed.
-              1. Redirect: in GHL > Sites > Surveys > this survey > Settings > On Submit / Redirect,
-                 enter https://enquire.easyplansdb.com/thank-you.html (fires the Meta Lead event).
-              2. Hidden UTM fields: add hidden fields to the survey named
-                 utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
-                 script.js adds these values to this iframe's src, and GHL fills matching fields from the query string.
-              form_embed.js resizes the iframe to the survey's height, so no space is reserved here.
-            -->
-            <iframe src="https://api.leadconnectorhq.com/widget/survey/UD3TpQjwsxR5sHFjnljQ" style="border:none;width:100%;" scrolling="no" id="UD3TpQjwsxR5sHFjnljQ" title="survey"></iframe>
-            <script src="https://link.msgsndr.com/js/form_embed.js"></script>
-        </div>
-        <p class="epd-hero__form-call">Rather talk now? Call <a href="tel:+447506699550">07506 699 550</a></p>
-      </section>
-    </div>
-    <ul class="epd-hero__trust" aria-label="Why homeowners trust us">
-      <li><span class="epd-stars" aria-hidden="true">★★★★★</span> 5-star rated on Checkatrade</li>
-      <li>10+ years building in East London &amp; Essex</li>
-      <li>100+ projects completed</li>
-    </ul>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.6-3.4 8.4-8 9-4.6-.6-8-4.4-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-hat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 16a8 8 0 0116 0M2 16h20v2.5H2zM10 8.3V5.5h4v2.8"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 17L17 3l4 4L7 21z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 13l2 2M10 10l2 2M13 7l2 2"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+</svg>
 
-  <main>
-    <!-- Problem: two-column contrast, what usually happens vs what you get -->
-    <section class="epd-contrast" aria-labelledby="contrast-title">
-      <div class="epd-wrap">
-        <h2 id="contrast-title" class="epd-h2">You've heard the horror stories</h2>
-        <p class="epd-lead">Here's what usually goes wrong, and what you get instead.</p>
-        <div class="epd-contrast__table" role="table" aria-label="What usually happens compared with Easy Plans DB">
-          <div class="epd-contrast__head" role="row">
-            <span role="columnheader">What usually happens</span>
-            <span role="columnheader">With Easy Plans DB</span>
-          </div>
-          <div class="epd-contrast__row" role="row">
-            <div class="epd-contrast__bad" role="cell"><strong>Quotes, then they go quiet</strong> You chase for weeks and still don't know when work starts.</div>
-            <div class="epd-contrast__good" role="cell">You get a written quote and a start date you can plan around.</div>
-          </div>
-          <div class="epd-contrast__row" role="row">
-            <div class="epd-contrast__bad" role="cell"><strong>Six weeks becomes six months</strong> The job drags on while you live on a building site.</div>
-            <div class="epd-contrast__good" role="cell">You see the full timeline before anyone picks up a tool.</div>
-          </div>
-          <div class="epd-contrast__row" role="row">
-            <div class="epd-contrast__bad" role="cell"><strong>The final bill keeps growing</strong> Extras appear that nobody mentioned at the start.</div>
-            <div class="epd-contrast__good" role="cell">Your quote is itemised, so you know where every pound goes.</div>
-          </div>
-          <div class="epd-contrast__row" role="row">
-            <div class="epd-contrast__bad" role="cell"><strong>You never know what's happening</strong> You hear about problems after they've already cost you.</div>
-            <div class="epd-contrast__good" role="cell">You get regular updates from one named contact.</div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Gallery: swipe carousel on every screen size, two and a bit photos in view on desktop with arrow buttons.
-         Client project photos. Add the area to each caption once the client confirms where each project was. -->
-    <section class="epd-gallery" aria-labelledby="gallery-title">
-      <div class="epd-wrap epd-gallery__head">
-        <div>
-          <h2 id="gallery-title" class="epd-h2">Recent work across East London and Essex</h2>
-          <p class="epd-lead">Swipe through a few of our finished projects.</p>
-        </div>
-        <div class="epd-gallery__nav">
-          <button type="button" class="epd-gallery__btn" data-epd-slide="-1" aria-label="Previous photos" aria-controls="epd-gallery-track">←</button>
-          <button type="button" class="epd-gallery__btn" data-epd-slide="1" aria-label="Next photos" aria-controls="epd-gallery-track">→</button>
-        </div>
-      </div>
-      <div class="epd-gallery__track" id="epd-gallery-track" tabindex="0" aria-label="Project photos">
-        <figure class="epd-shot">
-          <img src="images/kitchen-extension-open-plan.webp" alt="Open-plan kitchen extension with a long island, pendant lights and steel-framed glass doors" width="1600" height="1050" loading="lazy">
-          <figcaption>Kitchen extension · open-plan with steel-framed doors</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/new-build-exterior.webp" alt="Three-storey white new-build house with a glazed gable, Juliet balcony and new driveway" width="1000" height="1340" loading="lazy">
-          <figcaption>New build · three storeys with a glazed gable</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/loft-bathroom-skylight.webp" alt="Loft bathroom with a freestanding bath, skylight and palm-print wall tiles" width="1600" height="1058" loading="lazy">
-          <figcaption>Loft conversion · bathroom under a new skylight</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/bathroom-walk-in-shower.webp" alt="Bathroom with a walk-in rainfall shower, green stone-effect tiles and a double vanity" width="1600" height="1200" loading="lazy">
-          <figcaption>Bathroom · walk-in shower and double vanity</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/bedroom-panelled-wall.webp" alt="Bedroom with a full-height panelled wall, wall lights and a ceiling fan" width="1600" height="1067" loading="lazy">
-          <figcaption>Full refurbishment · bedroom with panelled feature wall</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/bathroom-green-stone-shower.webp" alt="Walk-in shower with a green stone-effect feature wall, oak-effect cabinets and heated towel rail" width="1600" height="1200" loading="lazy">
-          <figcaption>Bathroom · green stone feature wall</figcaption>
-        </figure>
-        <figure class="epd-shot">
-          <img src="images/staircase-panelling.webp" alt="New white staircase with square spindles and panelled walls" width="1000" height="1521" loading="lazy">
-          <figcaption>Full refurbishment · new staircase and wall panelling</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- How it works: three steps over one wide photo -->
-    <section class="epd-steps" aria-labelledby="steps-title">
-      <img class="epd-steps__bg" src="images/bathroom-freestanding-bath.webp" alt="" width="1280" height="896" loading="lazy">
-      <div class="epd-wrap epd-steps__inner">
-        <h2 id="steps-title" class="epd-h2">Three steps to your quote</h2>
-        <ol class="epd-steps__list">
-          <li><span class="epd-num">1</span><h3>Answer a few quick questions</h3><p>It takes under 2 minutes on your phone.</p></li>
-          <li><span class="epd-num">2</span><h3>Talk it through with us</h3><p>Book a free call at a time that suits you.</p></li>
-          <li><span class="epd-num">3</span><h3>Get your plan and quote</h3><p>You get a clear plan, an honest timeline and an accurate price.</p></li>
-        </ol>
-        <a class="epd-btn epd-btn--light" href="#quote" data-epd-cta>Get My Renovation Quote</a>
-      </div>
-    </section>
-
-    <!-- Mechanism: alternating photo / points rows. Confirm each point with the client before launch. -->
-    <section class="epd-why" aria-labelledby="why-title">
-      <div class="epd-wrap epd-why__head">
-        <h2 id="why-title" class="epd-h2">Why your project stays on track</h2>
-        <p class="epd-lead">One team designs it, prices it and builds it.</p>
-      </div>
-      <div class="epd-why__row">
-        <div class="epd-why__media">
-          <img src="images/kitchen-white-island.webp" alt="Bright white kitchen with a timber island and tall windows" width="1280" height="853" loading="lazy">
-        </div>
-        <div class="epd-why__points">
-          <div class="epd-point"><span class="epd-num epd-num--dark">1</span><div><h3>Design and build, one team</h3><p>Your drawings and your build come from the same people, so nothing gets lost between firms.</p></div></div>
-          <div class="epd-point"><span class="epd-num epd-num--dark">2</span><div><h3>A price you can check</h3><p>Your quote is broken down line by line before you commit.</p></div></div>
-        </div>
-      </div>
-      <div class="epd-why__row epd-why__row--flip">
-        <div class="epd-why__media">
-          <img src="images/kitchen-beamed-island.webp" alt="Stone kitchen island under exposed oak beams" width="1280" height="968" loading="lazy">
-        </div>
-        <div class="epd-why__points">
-          <div class="epd-point"><span class="epd-num epd-num--dark">3</span><div><h3>A timeline you can hold us to</h3><p>You see the schedule week by week before day one on site.</p></div></div>
-          <div class="epd-point"><span class="epd-num epd-num--dark">4</span><div><h3>One contact, start to finish</h3><p>You always know who to call and what happens next.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Reviews: featured quote next to stats, then three short reviews.
-         All quotes are verified Checkatrade reviews (checkatrade.com/trades/easyplansdesignandbuild/reviews),
-         trimmed for length. Areas come from the job postcode shown on each review. -->
-    <section class="epd-voice" aria-labelledby="voice-title">
-      <div class="epd-wrap">
-        <h2 id="voice-title" class="epd-visually-hidden">What homeowners say</h2>
-        <div class="epd-voice__inner">
-          <figure class="epd-voice__quote">
-            <span class="epd-stars" aria-label="Rated 10 out of 10">★★★★★</span>
-            <blockquote><p>They stuck to quote and the timeline they gave for completion.</p></blockquote>
-            <figcaption>Loft conversion and double-storey extension · Upminster · Verified Checkatrade review</figcaption>
-          </figure>
-          <dl class="epd-voice__stats">
-            <div><dt>10+</dt><dd>years in business</dd></div>
-            <div><dt>100+</dt><dd>projects completed</dd></div>
-            <div><dt>5★</dt><dd>rated on Checkatrade</dd></div>
-          </dl>
-        </div>
-        <div class="epd-voice__wall">
-          <figure>
-            <blockquote><p>"Converted my loft to a double bedroom with an en-suite. Completed with no delays and a quality finish."</p></blockquote>
-            <figcaption>Loft conversion · Romford</figcaption>
-          </figure>
-          <figure>
-            <blockquote><p>"We needed the work completed within 3 months. To Dave's word, it was done within the time frame."</p></blockquote>
-            <figcaption>Loft extension and full refurbishment · Ilford</figcaption>
-          </figure>
-          <figure>
-            <blockquote><p>"Done really well and really reliably. Very helpful and respectful to neighbours."</p></blockquote>
-            <figcaption>HMO conversion · Forest Gate</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ: two-column accordion on desktop. Keep in sync with thank-you.html. -->
-    <section class="epd-faq" aria-labelledby="faq-title">
-      <div class="epd-wrap">
-        <h2 id="faq-title" class="epd-h2">Questions homeowners ask us</h2>
-        <div class="epd-faq__grid">
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What happens after I fill in the form?</button></h3>
-            <div class="epd-faq__panel" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden><p>One of our team calls you for a short chat about your project. If we're a good fit, we book your free consultation.</p></div>
-          </div>
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">We're still planning. Is it too early?</button></h3>
-            <div class="epd-faq__panel" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden><p>No. The earlier you talk to us, the easier it is to plan design, timings and budget together.</p></div>
-          </div>
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">What if my budget doesn't match what I want?</button></h3>
-            <div class="epd-faq__panel" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden><p>Tell us your number. We'll be honest about what it covers and where you could save.</p></div>
-          </div>
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">What areas do you cover?</button></h3>
-            <div class="epd-faq__panel" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden><p>Mainly East London and Essex: Romford, Hornchurch, Upminster, Dagenham, Rainham, Grays, Ilford, Barking, Woodford, Chigwell, Loughton, Stratford, Leyton, Walthamstow and the rest of the RM, IG and E postcodes.</p><p>We also work in Chelmsford, Brentwood, Billericay, Epping, Basildon, Wickford, Rayleigh, Benfleet and Southend, and in parts of North Kent, including Dartford, Bexleyheath, Erith, Gravesend and Medway.</p></div>
-          </div>
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">Do you do full design and build?</button></h3>
-            <div class="epd-faq__panel" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden><p>Yes. We can take your project from drawings to handover, so you deal with one team.</p></div>
-          </div>
-          <div class="epd-faq__item">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Do you work with developers?</button></h3>
-            <div class="epd-faq__panel" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden><p>Yes. We build for homeowners and developers, from single extensions to new builds.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- What you get from the call -->
-    <section class="epd-call" aria-labelledby="call-title">
-      <div class="epd-wrap epd-call__inner">
-        <h2 id="call-title" class="epd-h2">What you get from the call</h2>
-        <ul class="epd-call__list">
-          <li>A clear idea of what your project involves and how long it takes.</li>
-          <li>An honest view on whether your budget is realistic.</li>
-          <li>Answers to your questions before you commit to anything.</li>
-          <li>A straight answer on whether we're the right fit.</li>
-          <li>No pressure and no hard sell.</li>
-        </ul>
-        <a class="epd-btn" href="#quote" data-epd-cta>Book Your Free Project Quote</a>
-      </div>
-    </section>
-
-    <!-- Final CTA over a full-bleed photo -->
-    <section class="epd-final" id="final" aria-labelledby="final-title">
-      <img class="epd-final__bg" src="images/kitchen-extension-open-plan.webp" alt="" width="1600" height="1050" loading="lazy">
-      <div class="epd-wrap epd-final__inner">
-        <h2 id="final-title" class="epd-h2">Get it built right the first time</h2>
-        <p class="epd-lead">Tell us what you want to build and we'll show you how.</p>
-        <a class="epd-btn epd-btn--light" href="#quote" data-epd-cta>Book Your Free Project Quote</a>
-        <p class="epd-friction epd-friction--light">Takes 2 minutes. You're not committing to anything.</p>
-        <p class="epd-final__call">Or call <a href="tel:+447506699550">07506 699 550</a></p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="epd-footer">
-    <div class="epd-wrap">
-      <p class="epd-wordmark">Easy Plans <b>DB</b></p>
-      <p>Design and build for homes across East London, Essex and North Kent.</p>
-      <p class="epd-footer__links"><a href="privacy.html" data-epd-carry>Privacy Policy</a> <a href="terms.html" data-epd-carry>Terms of Service</a></p>
-      <p class="epd-footer__copy">© <span data-epd-year>2026</span> Easy Plans DB Limited. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <!-- Sticky mobile CTA: pill button plus round call button, shown after the hero -->
-  <div class="epd-dock" aria-hidden="true">
-    <a class="epd-dock__cta" href="#quote" data-epd-cta tabindex="-1">Book Your Free Project Quote</a>
-    <a class="epd-dock__call" href="tel:+447506699550" aria-label="Call 07506 699 550" tabindex="-1">
-      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1z"/></svg>
-    </a>
+<header class="top">
+  <div class="wrap">
+    <div class="logo">EASY PLANS <b>DB</b></div>
+    <a class="phone" href="tel:+447506699550"><svg aria-hidden="true"><use href="#i-phone"/></svg>07506 699 550</a>
   </div>
+</header>
 
-  <script src="script.js"></script>
+<!-- 1. HERO + INLINE FORM -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">For homeowners across East London and Essex</p>
+      <h1>Your renovation, finished on time and on budget</h1>
+      <p class="sub">Extensions, loft conversions and full refurbishments, designed and built by one team.</p>
+      <div class="surveyor"><svg aria-hidden="true"><use href="#i-user"/></svg>One building surveyor manages your project from day one to sign-off.</div>
+    </div>
+    <div class="hero-side">
+    <figure class="ratebadge" aria-label="Customer review">
+      <div class="rb-head">
+        <span class="rb-av" aria-hidden="true">U</span>
+        <div class="rb-who"><strong>Upminster homeowner</strong><span>Loft conversion and double-storey extension</span></div>
+        <span class="rb-ver"><svg aria-hidden="true"><use href="#i-check"/></svg>Verified</span>
+      </div>
+      <div class="stars" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+      <q>They stuck to quote and the timeline they gave for completion.</q>
+      <small>Verified Checkatrade review · 5-star rated on Checkatrade</small>
+    </figure>
+    <div class="formcard" id="quote">
+      <h2>Book your free project quote</h2>
+      <p class="intro">Takes 2 minutes. You're not committing to anything.</p>
+      <!-- GHL survey. On submit it redirects to thank-you.html, where the Meta Lead event fires.
+           script.js adds UTMs and click IDs to the iframe src so GHL fills the matching hidden fields.
+           The pop-up below borrows this same iframe while it's open, so there is only ever one survey on the page. -->
+      <div class="survey-slot" id="hero-slot">
+        <iframe src="https://api.leadconnectorhq.com/widget/survey/UD3TpQjwsxR5sHFjnljQ" style="border:none;width:100%;" scrolling="no" id="UD3TpQjwsxR5sHFjnljQ" title="survey"></iframe><script src="https://link.msgsndr.com/js/form_embed.js"></script>
+      </div>
+      <p class="callalt">Rather talk now? Call <a href="tel:+447506699550">07506 699 550</a></p>
+    </div>
+    </div>
+    <div class="hero-proof">
+      <ul class="checks">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>A written quote and a start date you can plan around</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your quote is itemised, so you know where every pound goes</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Regular updates from one named contact</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap">
+  <div><strong>5★</strong><span>Rated on Checkatrade</span></div>
+  <div><strong>10+</strong><span>Years in business</span></div>
+  <div><strong>100+</strong><span>Projects completed</span></div>
+</div></div>
+
+<!-- 2. REVIEWS CAROUSEL -->
+<section class="section alt">
+  <div class="wrap">
+    <div class="head"><h2>What homeowners say</h2></div>
+    <div class="carousel">
+      <div class="track" id="rtrack">
+        <article class="rcard">
+          <div class="rphoto"><img loading="lazy" src="images/kitchen-extension-open-plan.webp" alt="Finished extension project"><small>Example of similar work</small></div>
+          <div class="rbody">
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <q>They stuck to quote and the timeline they gave for completion.</q>
+            <span class="tag">Loft conversion and double-storey extension</span>
+            <p class="rmeta"><strong>Upminster</strong> · Verified Checkatrade review</p>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto"><img loading="lazy" src="images/loft-bathroom-skylight.webp" alt="Finished loft conversion"><small>Example of similar work</small></div>
+          <div class="rbody">
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <q>Converted my loft to a double bedroom with an en-suite. Completed with no delays and a quality finish.</q>
+            <span class="tag">Loft conversion</span>
+            <p class="rmeta"><strong>Romford</strong></p>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto"><img loading="lazy" src="images/staircase-panelling.webp" alt="Finished full refurbishment"><small>Example of similar work</small></div>
+          <div class="rbody">
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <q>We needed the work completed within 3 months. To Dave's word, it was done within the time frame.</q>
+            <span class="tag">Loft extension and full refurbishment</span>
+            <p class="rmeta"><strong>Ilford</strong></p>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto"><img loading="lazy" src="images/bedroom-panelled-wall.webp" alt="Finished conversion"><small>Example of similar work</small></div>
+          <div class="rbody">
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <q>Done really well and really reliably. Very helpful and respectful to neighbours.</q>
+            <span class="tag">HMO conversion</span>
+            <p class="rmeta"><strong>Forest Gate</strong></p>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto"><img loading="lazy" src="images/bathroom-walk-in-shower.webp" alt="Finished renovation"><small>Example of similar work</small></div>
+          <div class="rbody">
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <q>Easy Plans Design and Build were outstanding from start to finish. Professional, reliable, and easy to communicate with. They made the whole process stress-free and delivered exactly what was promised.</q>
+            <span class="tag">Design and build</span>
+            <p class="rmeta"><strong>Bark review</strong></p>
+          </div>
+        </article>
+      </div>
+      <button class="arrow prev" aria-label="Previous review"><svg><use href="#i-left"/></svg></button><button class="arrow next" aria-label="Next review"><svg><use href="#i-right"/></svg></button>
+    </div>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 3. HORROR STORIES -->
+<section class="section">
+  <div class="wrap">
+    <div class="head"><h2>You've heard the horror stories</h2><p>Here's what usually goes wrong, and what you get instead.</p></div>
+    <div class="vs">
+      <div class="vcard"><div class="vbad"><span class="label">What usually happens</span><h3>Quotes, then they go quiet</h3><p>You chase for weeks and still don't know when work starts.</p></div><div class="vgood"><svg aria-hidden="true"><use href="#i-check"/></svg><div><span class="label">With Easy Plans DB</span><p>You get a written quote and a start date you can plan around.</p></div></div></div>
+      <div class="vcard"><div class="vbad"><span class="label">What usually happens</span><h3>Six weeks becomes six months</h3><p>The job drags on while you live on a building site.</p></div><div class="vgood"><svg aria-hidden="true"><use href="#i-check"/></svg><div><span class="label">With Easy Plans DB</span><p>You see the full timeline before anyone picks up a tool.</p></div></div></div>
+      <div class="vcard"><div class="vbad"><span class="label">What usually happens</span><h3>The final bill keeps growing</h3><p>Extras appear that nobody mentioned at the start.</p></div><div class="vgood"><svg aria-hidden="true"><use href="#i-check"/></svg><div><span class="label">With Easy Plans DB</span><p>Your quote is itemised, so you know where every pound goes.</p></div></div></div>
+      <div class="vcard"><div class="vbad"><span class="label">What usually happens</span><h3>You never know what's happening</h3><p>You hear about problems after they've already cost you.</p></div><div class="vgood"><svg aria-hidden="true"><use href="#i-check"/></svg><div><span class="label">With Easy Plans DB</span><p>You get regular updates from one named contact.</p></div></div></div>
+    </div>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 4. RECENT WORK (auto-scrolling) -->
+<section class="section alt">
+  <div class="wrap"><div class="head"><h2>Recent work across East London and Essex</h2><p>A few of our finished projects.</p></div></div>
+  <div class="marquee" aria-label="Recent projects">
+    <div class="mtrack" id="mtrack">
+      <figure class="mitem"><img loading="lazy" src="images/kitchen-extension-open-plan.webp" alt="Kitchen extension, open-plan with steel-framed doors"><span>Kitchen extension · open-plan with steel-framed doors</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/new-build-exterior.webp" alt="Three-storey new build with a glazed gable"><span>New build · three storeys with a glazed gable</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/loft-bathroom-skylight.webp" alt="Loft conversion bathroom under a new skylight"><span>Loft conversion · bathroom under a new skylight</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/bathroom-walk-in-shower.webp" alt="Bathroom with walk-in shower and double vanity"><span>Bathroom · walk-in shower and double vanity</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/bedroom-panelled-wall.webp" alt="Bedroom with panelled feature wall"><span>Full refurbishment · bedroom with panelled feature wall</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/bathroom-green-stone-shower.webp" alt="Bathroom with green stone feature wall"><span>Bathroom · green stone feature wall</span></figure>
+      <figure class="mitem"><img loading="lazy" src="images/staircase-panelling.webp" alt="New staircase and wall panelling"><span>Full refurbishment · new staircase and wall panelling</span></figure>
+    </div>
+  </div>
+  <div class="wrap"><div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div></div>
+</section>
+
+<!-- 5. THREE STEPS -->
+<section class="section">
+  <div class="wrap">
+    <div class="head"><h2>Three steps to your quote</h2></div>
+    <ol class="timeline">
+      <li class="tstep"><span class="tnum">1</span><div><h3>Answer a few quick questions</h3><p>It takes under 2 minutes on your phone.</p></div></li>
+      <li class="tchev" aria-hidden="true"><svg><use href="#i-right"/></svg></li>
+      <li class="tstep"><span class="tnum">2</span><div><h3>Talk it through with us</h3><p>Book a free call at a time that suits you.</p></div></li>
+      <li class="tchev" aria-hidden="true"><svg><use href="#i-right"/></svg></li>
+      <li class="tstep"><span class="tnum">3</span><div><h3>Get your plan and quote</h3><p>You get a clear plan, an honest timeline and an accurate price.</p></div></li>
+    </ol>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 6. WHY -->
+<section class="section alt">
+  <div class="wrap">
+    <div class="head"><h2>Why your project stays on track</h2><p>One team designs it, prices it and builds it.</p></div>
+    <div class="why">
+      <div class="wcard"><span class="wicon"><svg><use href="#i-ruler"/></svg></span><div><h3>Design and build, one team</h3><p>Your drawings and your build come from the same people, so nothing gets lost between firms.</p></div></div>
+      <div class="wcard"><span class="wicon"><svg><use href="#i-receipt"/></svg></span><div><h3>A price you can check</h3><p>Your quote is broken down line by line before you commit.</p></div></div>
+      <div class="wcard"><span class="wicon"><svg><use href="#i-cal"/></svg></span><div><h3>A timeline you can hold us to</h3><p>You see the schedule week by week before day one on site.</p></div></div>
+      <div class="wcard"><span class="wicon"><svg><use href="#i-user"/></svg></span><div><h3>One contact, start to finish</h3><p>You always know who to call and what happens next.</p></div></div>
+    </div>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section class="section">
+  <div class="wrap">
+    <div class="head"><h2>Questions homeowners ask us</h2></div>
+    <div class="faq">
+      <details><summary>What happens after I fill in the form?</summary><p>One of our team calls you for a short chat about your project. If we're a good fit, we book your free consultation.</p></details>
+      <details><summary>We're still planning. Is it too early?</summary><p>No. The earlier you talk to us, the easier it is to plan design, timings and budget together.</p></details>
+      <details><summary>What if my budget doesn't match what I want?</summary><p>Tell us your number. We'll be honest about what it covers and where you could save.</p></details>
+      <details><summary>What areas do you cover?</summary><p>Mainly East London and Essex: Romford, Hornchurch, Upminster, Dagenham, Rainham, Grays, Ilford, Barking, Woodford, Chigwell, Loughton, Stratford, Leyton, Walthamstow and the rest of the RM, IG and E postcodes. We also work in Chelmsford, Brentwood, Billericay, Epping, Basildon, Wickford, Rayleigh, Benfleet and Southend, and in parts of North Kent, including Dartford, Bexleyheath, Erith, Gravesend and Medway.</p></details>
+      <details><summary>Do you do full design and build?</summary><p>Yes. We can take your project from drawings to handover, so you deal with one team.</p></details>
+      <details><summary>Do you work with developers?</summary><p>Yes. We build for homeowners and developers, from single extensions to new builds.</p></details>
+    </div>
+    <div class="guarantee">
+      <div class="gseal">10<small>YEARS</small></div>
+      <h3>10-year warranty</h3>
+      <p>Every project we build comes with a 10-year warranty, so you're covered long after we hand over.</p>
+    </div>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 8. WHAT YOU GET FROM THE CALL -->
+<section class="section alt">
+  <div class="wrap">
+    <div class="head"><h2>What you get from the call</h2></div>
+    <ul class="ticks">
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg>A clear idea of what your project involves and how long it takes.</li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg>An honest view on whether your budget is realistic.</li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg>Answers to your questions before you commit to anything.</li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg>A straight answer on whether we're the right fit.</li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg>No pressure and no hard sell.</li>
+    </ul>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+  </div>
+</section>
+
+<!-- 9. FINAL -->
+<section class="final dark">
+  <div class="wrap">
+    <h2>Get it built right the first time</h2>
+    <p>Tell us what you want to build and we'll show you how.</p>
+    <div class="cta-row"><button class="btn" data-open>Get My Project Quote</button><small>Takes 2 minutes. You're not committing to anything.</small></div>
+    <p class="callalt">Or call <a href="tel:+447506699550">07506 699 550</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">EASY PLANS <b>DB</b></div>
+    <p>Design and build for homes across East London, Essex and North Kent.</p>
+    <p><a href="privacy.html" data-epd-carry>Privacy Policy</a><a href="terms.html" data-epd-carry>Terms of Service</a></p>
+    <small>© <span data-epd-year>2026</span> Easy Plans DB Limited. All rights reserved.</small>
+  </div>
+</footer>
+
+<!-- Sticky CTA (mobile bar, desktop floating) -->
+<div class="sticky" id="sticky">
+  <button class="btn" data-open>Get My Project Quote</button>
+  <a class="call" href="tel:+447506699550" aria-label="Call 07506 699 550"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+</div>
+
+<!-- Pop-up form -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Book your free project quote">
+  <div class="formcard">
+    <button class="close" aria-label="Close" data-close>×</button>
+    <h2>Book your free project quote</h2>
+    <p class="intro">Takes 2 minutes. You're not committing to anything.</p>
+    <div class="survey-slot" id="modal-slot"></div>
+    <p class="callalt">Rather talk now? Call <a href="tel:+447506699550">07506 699 550</a></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+(function(){
+  // pop-up
+  const modal=document.getElementById('modal');
+  let last=null;
+  const survey=document.getElementById('UD3TpQjwsxR5sHFjnljQ'), heroSlot=document.getElementById('hero-slot'), modalSlot=document.getElementById('modal-slot');
+  // one survey on the page: the pop-up borrows the hero iframe and gives it back on close
+  const open=e=>{last=e.currentTarget;modalSlot.appendChild(survey);modal.classList.add('open');document.body.classList.add('lock');setTimeout(()=>modal.querySelector('[data-close]').focus({preventScroll:true}),50)};
+  const close=()=>{modal.classList.remove('open');document.body.classList.remove('lock');heroSlot.appendChild(survey);last&&last.focus({preventScroll:true})};
+  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',open));
+  modal.querySelector('[data-close]').onclick=close;
+  modal.addEventListener('click',e=>{if(e.target===modal)close()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+
+  // reviews carousel: infinite loop with arrows, swipe, dots and gentle autoplay
+  const track=document.getElementById('rtrack');
+  const orig=[...track.children], n=orig.length;
+  const mk=c=>{const x=c.cloneNode(true);x.setAttribute('aria-hidden','true');x.querySelectorAll('img').forEach(i=>i.alt='');return x};
+  orig.slice().reverse().forEach(c=>track.prepend(mk(c)));
+  orig.forEach(c=>track.append(mk(c)));
+  const all=[...track.children];
+  const stepW=()=>all[1].offsetLeft-all[0].offsetLeft;
+  const centerOf=k=>all[k].offsetLeft-track.offsetLeft-(track.clientWidth-all[k].offsetWidth)/2;
+  const idx=()=>Math.round((track.scrollLeft-centerOf(0))/stepW());
+  const jump=x=>{track.style.scrollBehavior='auto';track.style.scrollSnapType='none';track.scrollLeft=x;track.offsetHeight;track.style.scrollSnapType='';track.style.scrollBehavior='';};
+  const go=k=>track.scrollTo({left:centerOf(k),behavior:'smooth'});
+  const arrows=[...document.querySelectorAll('.carousel .arrow')];
+  const mark=()=>{const im=all[0].querySelector('img');const y=innerWidth>=900?track.offsetTop+(track.offsetHeight-12)/2:track.offsetTop+im.offsetTop+im.offsetHeight/2;arrows.forEach(a=>a.style.top=y+'px')};
+  requestAnimationFrame(()=>{jump(centerOf(n));mark()});
+  let t;
+  track.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const i=idx();if(i<n)jump(track.scrollLeft+n*stepW());else if(i>=2*n)jump(track.scrollLeft-n*stepW());},140)});
+  document.querySelector('.arrow.prev').onclick=()=>{go(idx()-1);restart()};
+  document.querySelector('.arrow.next').onclick=()=>{go(idx()+1);restart()};
+  let timer=null, hold=false;
+  const play=()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>{if(!hold&&!document.hidden)go(idx()+1)},4500)};
+  const restart=()=>{clearInterval(timer);play()};
+  const car=document.querySelector('.carousel');
+  ['mouseenter','touchstart','focusin'].forEach(e=>car.addEventListener(e,()=>hold=true,{passive:true}));
+  ['mouseleave','touchend','focusout'].forEach(e=>car.addEventListener(e,()=>hold=false,{passive:true}));
+  window.addEventListener('resize',()=>{jump(centerOf(n+((idx()%n)+n)%n));mark()});
+  play();
+
+  // project marquee: duplicate items for a seamless loop
+  const mt=document.getElementById('mtrack');mt.innerHTML+=mt.innerHTML;
+  [...mt.children].slice(mt.children.length/2).forEach(f=>f.setAttribute('aria-hidden','true'));
+
+  // sticky CTA: shows once the hero form is scrolled past, hides while the final section is on screen
+  const sticky=document.getElementById('sticky'), hf=document.getElementById('quote'), fin=document.querySelector('.final');
+  let pastForm=false, finalOn=false;
+  const sync=()=>sticky.classList.toggle('show',pastForm&&!finalOn);
+  new IntersectionObserver(([e])=>{pastForm=!e.isIntersecting&&e.boundingClientRect.top<0;sync()}).observe(hf);
+  new IntersectionObserver(([e])=>{finalOn=e.isIntersecting;sync()},{threshold:.15}).observe(fin);
+})();
+</script>
 </body>
 </html>
