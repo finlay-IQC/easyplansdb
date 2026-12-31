@@ -221,16 +221,6 @@ footer small{color:#AAB4D0}
 .sticky .call svg{width:22px;height:22px}
 body{padding-bottom:0}
 
-/* Modal */
-.modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(10,19,48,.6);padding:0}
-.modal.open{display:flex;animation:fadebg .2s ease}
-@keyframes fadebg{from{opacity:0}to{opacity:1}}
-.modal .formcard{width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;position:relative;animation:up .25s ease}
-@keyframes up{from{transform:translateY(30px)}to{transform:none}}
-.modal .formcard h2{padding-right:44px}
-.close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:24px;cursor:pointer;color:var(--ink)}
-body.lock{overflow:hidden}
-
 /* Desktop */
 @media(min-width:900px){
   .section{padding:72px 0}
@@ -256,8 +246,6 @@ body.lock{overflow:hidden}
   .sticky{left:auto;right:24px;bottom:24px;background:none;box-shadow:none;padding:0;width:auto}
   .sticky .btn{flex:0 0 auto;padding:0 32px}
   .sticky .call{background:#fff}
-  .modal{align-items:center;padding:20px}
-  .modal .formcard{border-radius:20px}
 }
 @media(max-width:420px){.phone{font-size:14px}.logo{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.marquee{overflow-x:auto}}
@@ -316,7 +304,7 @@ body.lock{overflow:hidden}
       <p class="intro">Takes 2 minutes. You're not committing to anything.</p>
       <!-- GHL survey. On submit it redirects to thank-you.html, where the Meta Lead event fires.
            script.js adds UTMs and click IDs to the iframe src so GHL fills the matching hidden fields.
-           The pop-up below borrows this same iframe while it's open, so there is only ever one survey on the page. -->
+           Only one survey on the page. Never move this iframe in the DOM: moving it reloads the survey. CTAs scroll to #quote. -->
       <div class="survey-slot" id="hero-slot">
         <iframe src="https://api.leadconnectorhq.com/widget/survey/UD3TpQjwsxR5sHFjnljQ" style="border:none;width:100%;" scrolling="no" id="UD3TpQjwsxR5sHFjnljQ" title="survey"></iframe><script src="https://link.msgsndr.com/js/form_embed.js"></script>
       </div>
@@ -515,30 +503,12 @@ body.lock{overflow:hidden}
   <button class="btn" data-open>Get My Project Quote</button>
 </div>
 
-<!-- Pop-up form -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Book your free project quote">
-  <div class="formcard">
-    <button class="close" aria-label="Close" data-close>×</button>
-    <h2>Book your free project quote</h2>
-    <p class="intro">Takes 2 minutes. You're not committing to anything.</p>
-    <div class="survey-slot" id="modal-slot"></div>
-  </div>
-</div>
-
 <script src="script.js"></script>
 <script>
 (function(){
-  // pop-up
-  const modal=document.getElementById('modal');
-  let last=null;
-  const survey=document.getElementById('UD3TpQjwsxR5sHFjnljQ'), heroSlot=document.getElementById('hero-slot'), modalSlot=document.getElementById('modal-slot');
-  // one survey on the page: the pop-up borrows the hero iframe and gives it back on close
-  const open=e=>{last=e.currentTarget;modalSlot.appendChild(survey);modal.classList.add('open');document.body.classList.add('lock');setTimeout(()=>modal.querySelector('[data-close]').focus({preventScroll:true}),50)};
-  const close=()=>{modal.classList.remove('open');document.body.classList.remove('lock');heroSlot.appendChild(survey);last&&last.focus({preventScroll:true})};
-  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',open));
-  modal.querySelector('[data-close]').onclick=close;
-  modal.addEventListener('click',e=>{if(e.target===modal)close()});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  // every CTA jumps straight to the hero form (instant: a long smooth scroll can stall on slow phones); the survey iframe is never moved
+  const quoteForm=document.getElementById('quote');
+  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>quoteForm.scrollIntoView({behavior:'instant',block:'start'})));
 
   // reviews carousel: infinite loop with arrows, swipe, dots and gentle autoplay
   const track=document.getElementById('rtrack');
