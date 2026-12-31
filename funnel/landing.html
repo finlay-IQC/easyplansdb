@@ -506,10 +506,9 @@ body{padding-bottom:0}
 <script src="script.js"></script>
 <script>
 (function(){
-  // every CTA scrolls to the hero form; the survey iframe is never moved
+  // every CTA jumps straight to the hero form (instant: a long smooth scroll can stall on slow phones); the survey iframe is never moved
   const quoteForm=document.getElementById('quote');
-  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>quoteForm.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})));
+  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>quoteForm.scrollIntoView({behavior:'instant',block:'start'})));
 
   // reviews carousel: infinite loop with arrows, swipe, dots and gentle autoplay
   const track=document.getElementById('rtrack');
